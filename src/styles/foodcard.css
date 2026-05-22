@@ -1,0 +1,601 @@
+/* Food Card Styles */
+.food-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #f0e6d8;
+  cursor: pointer;
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.image-container {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.food-card:hover .image-container img {
+  transform: scale(1.05);
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.food-card:hover .image-overlay {
+  opacity: 1;
+}
+
+.view-details-icon {
+  font-size: 2rem;
+  margin-bottom: 4px;
+}
+
+.view-details-text {
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badges-container {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  display: flex;
+  gap: 6px;
+  z-index: 2;
+}
+
+.discount-badge {
+  background: #ef4444;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.discount-percent {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.discount-label {
+  font-size: 9px;
+  text-transform: uppercase;
+}
+
+.new-badge {
+  background: #10b981;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.popular-badge {
+  background: #f59e0b;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.food-content {
+  padding: 12px;
+}
+
+.food-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.food-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #431407;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.food-badges {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.category-badge {
+  background: #fef3c7;
+  color: #92400e;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.food-type-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.food-type-badge.veg {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.food-type-badge.nonveg {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.food-type-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.food-description {
+  font-size: 11px;
+  color: #6b7280;
+  line-height: 1.4;
+  margin: 0 0 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.food-meta {
+  display: flex;
+  gap: 10px;
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.meta-icon {
+  font-size: 12px;
+}
+
+.meta-value {
+  font-size: 11px;
+}
+
+.price-cart-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 8px;
+  border-top: 1px solid #f5f5f5;
+}
+
+.price-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.discounted-price {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.discounted-price .currency {
+  font-size: 12px;
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.discounted-price .amount {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ef4444;
+}
+
+.original-price-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.original-price {
+  font-size: 12px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.savings-badge {
+  font-size: 10px;
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.regular-price {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.regular-price .currency {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.regular-price .amount {
+  font-size: 16px;
+  font-weight: 700;
+  color: #431407;
+}
+
+.cart-btn {
+  background: #ea580c;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.cart-btn:hover {
+  background: #c2410c;
+}
+
+.cart-btn.added {
+  background: #16a34a;
+  pointer-events: none;
+}
+
+/* Food Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.modal-box {
+  background: white;
+  border-radius: 16px;
+  max-width: 800px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0, 0, 0, 0.05);
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.close-btn:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.modal-left {
+  width: 100%;
+  position: relative;
+}
+
+.modal-left img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 16px 16px 0 0;
+}
+
+.modal-discount-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #ef4444;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.modal-right {
+  padding: 20px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #431407;
+  margin: 0;
+}
+
+.modal-food-type {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.modal-food-type.veg {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.modal-food-type.nonveg {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.modal-food-type .food-type-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.modal-category {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.category-label {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.category-value {
+  font-size: 13px;
+  font-weight: 600;
+  color: #431407;
+  background: #fef3c7;
+  padding: 2px 10px;
+  border-radius: 12px;
+}
+
+.modal-description {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+.modal-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.detail-icon {
+  font-size: 16px;
+}
+
+.detail-label {
+  color: #6b7280;
+}
+
+.detail-value {
+  font-weight: 600;
+  color: #431407;
+}
+
+.modal-price-section {
+  margin-bottom: 16px;
+}
+
+.modal-price-discount {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.modal-discounted-price {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.modal-discounted-price .currency {
+  font-size: 16px;
+  color: #ef4444;
+  font-weight: 700;
+}
+
+.modal-discounted-price .amount {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ef4444;
+}
+
+.modal-original-price {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal-regular-price {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.modal-regular-price .currency {
+  font-size: 16px;
+  color: #6b7280;
+}
+
+.modal-regular-price .amount {
+  font-size: 24px;
+  font-weight: 700;
+  color: #431407;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.modal-add-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #ffb347, #ff9f4a);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.modal-add-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 159, 74, 0.3);
+}
+
+.modal-edit-btn {
+  flex: 1;
+  background: #eff6ff;
+  color: #3b82f6;
+  border: 1px solid #dbeafe;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.modal-edit-btn:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+.modal-remove-btn {
+  flex: 1;
+  background: #fef2f2;
+  color: #ef4444;
+  border: 1px solid #fee2e2;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.modal-remove-btn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .modal-left img {
+    height: 200px;
+  }
+
+  .modal-right {
+    padding: 16px;
+  }
+
+  .modal-title {
+    font-size: 18px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+}

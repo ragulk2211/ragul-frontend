@@ -1,0 +1,57 @@
+/* Menu Actions Styles */
+.menu-actions-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.menu-actions-wrapper {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.add-menu-btn {
+  background: linear-gradient(135deg, #ffb347, #ff9f4a);
+  color: white;
+  box-shadow: 0 4px 12px rgba(255, 159, 74, 0.3);
+}
+
+.add-menu-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 159, 74, 0.4);
+}
+
+.remove-menu-btn {
+  background: #fef2f2;
+  color: #ef4444;
+  border: 1px solid #fee2e2;
+}
+
+.remove-menu-btn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.btn-text {
+  font-size: 14px;
+}

@@ -1,0 +1,41 @@
+/* Category Tabs Styles */
+.category-tabs-wrapper {
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 8px 16px;
+  background: white;
+  border-bottom: 1px solid #f0e6d8;
+  position: sticky;
+  top: 56px;
+  z-index: 99;
+  scrollbar-width: thin;
+}
+
+.category-tabs {
+  display: inline-flex;
+  gap: 8px;
+}
+
+.category-tab {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #e5d5c5;
+  background: white;
+  font-size: 13px;
+  font-weight: 500;
+  color: #7c2d12;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.category-tab:hover {
+  border-color: #ea580c;
+  color: #ea580c;
+}
+
+.category-tab.active-tab {
+  background: #ea580c;
+  border-color: #ea580c;
+  color: white;
+}
